@@ -1,0 +1,7 @@
+
+git hub url -->>
+
+https://github.com/vgaud6585/study-pace.git
+
+ngrok url -->>
+https://unforeseeably-unadvocated-marvin.ngrok-free.dev/
