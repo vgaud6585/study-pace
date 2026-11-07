@@ -12,36 +12,24 @@
 </head>
 <body>
 
-<header class="navbar">
-    <a href="{% url 'StudyPlace:dashboard' %}" class="brand">
-        Study Place
-    </a>
+<!--header start-->
+{% include 'StudyPlace/component/header.html' %}
 
-    <nav>
-        <a href="{% url 'StudyPlace:dashboard' %}">Dashboard</a>
-        <a href="{% url 'StudyPlace:language_list' %}">Languages</a>
-        <a href="{% url 'StudyPlace:content_list' %}">Contents</a>
-    </nav>
-</header>
-
+<!--main start-->
 <main class="container">
 
-    {% if messages %}
-        {% for message in messages %}
-            <div class="message {{ message.tags }}">
-                {{ message }}
-            </div>
-        {% endfor %}
-    {% endif %}
+    <!--message come here and use like succes warning error etc-->
+<!--header start-->
+{% include 'StudyPlace/component/message.html' %}
 
     {% block content %}
     {% endblock %}
 
 </main>
 
-<footer class="footer">
-    Study Place - Save the code you learn and quickly review it anytime.
-</footer>
+<!--footer start-->
+{% include 'StudyPlace/component/footer.html' %}
+
 
 </body>
 </html>
