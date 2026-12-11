@@ -5,3 +5,7 @@ https://github.com/vgaud6585/study-pace.git
 
 ngrok url -->>
 https://unforeseeably-unadvocated-marvin.ngrok-free.dev/
+
+username -->> vishalgaud
+useremail -->> vgaud6585@gmail.com
+userpassword -->> gaud

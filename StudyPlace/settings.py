@@ -115,3 +115,6 @@ MAILERS = {
         'BACKEND': 'django.core.mail.backends.console.EmailBackend',
     },
 }
+CSRF_TRUSTED_ORIGINS = [
+    'https://unforeseeably-unadvocated-marvin.ngrok-free.dev',
+]
